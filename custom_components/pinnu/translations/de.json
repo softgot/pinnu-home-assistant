@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "lists": {
+        "title": "Welche Listen?",
+        "description": "Alle, die dein Dashboard in Home Assistant sehen, sehen diese Listen und können abhaken. Standardmäßig sieht sie auch Assist, einschließlich Text, den andere geschrieben haben. Zum Abschalten gehst du zu Einstellungen → Sprachassistenten und gibst sie auf der Karte von Assist nicht mehr frei.",
+        "data": {
+          "household": "Listen auf der Haushaltstafel (Wir)",
+          "notes": "Weitere Listen",
+          "all_checklists": "Alle Listen"
+        },
+        "data_description": {
+          "household": "Neue Listen, die an die Tafel gehängt werden, erscheinen von selbst.",
+          "notes": "Wähle zum Beispiel die Einkaufsliste.",
+          "all_checklists": "Auch deine privaten. Notizen aus E-Mails oder Webseiten nur, wenn du sie oben auswählst."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Erneut bei Pinnu anmelden",
+        "description": "Home Assistant ist nicht mehr mit Pinnu verbunden."
+      }
+    },
+    "abort": {
+      "already_configured": "Dieses Pinnu-Konto ist bereits eingerichtet.",
+      "authorize_url_timeout": "Das Erstellen des Anmeldelinks hat zu lange gedauert.",
+      "cannot_connect": "Deine Notizen in Pinnu konnten nicht gelesen werden. Versuch es noch einmal.",
+      "cannot_register": "Pinnu hat die Verbindung nicht angenommen. Prüfe, ob Home Assistant online ist und die Integration My Home Assistant aktiv ist.",
+      "missing_configuration": "Die Integration ist nicht konfiguriert.",
+      "no_url_available": "Home Assistant hat keine Adresse, zu der die Anmeldung zurückkehren kann.",
+      "oauth_error": "Pinnu hat ein ungültiges Token geschickt.",
+      "oauth_failed": "Die Anmeldung ist fehlgeschlagen.",
+      "oauth_timeout": "Die Anmeldung hat zu lange gedauert.",
+      "oauth_unauthorized": "Pinnu hat die Anmeldung abgelehnt.",
+      "reauth_successful": "Wieder verbunden.",
+      "user_rejected_authorize": "Pinnu wurde nicht verbunden: {error}",
+      "wrong_account": "Das ist ein anderes Pinnu-Konto. Melde dich mit demselben wie vorher an."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Listen aus Pinnu",
+        "description": "Standardmäßig sieht Assist diese Listen, einschließlich Text, den andere geschrieben haben. Zum Abschalten gehst du zu Einstellungen → Sprachassistenten und gibst sie auf der Karte von Assist nicht mehr frei.",
+        "data": {
+          "household": "Listen auf der Haushaltstafel (Wir)",
+          "notes": "Weitere Listen",
+          "all_checklists": "Alle Listen",
+          "scan_seconds": "Wie oft die Listen geholt werden"
+        },
+        "data_description": {
+          "all_checklists": "Auch deine privaten. Notizen aus E-Mails oder Webseiten nur, wenn du sie oben auswählst.",
+          "scan_seconds":"So lange dauert es höchstens, bis eine Änderung vom Handy hier erscheint."
+        }
+      }
+    },
+    "abort": {
+      "cannot_connect": "Deine Notizen in Pinnu konnten nicht gelesen werden. Versuch es noch einmal.",
+      "not_loaded": "Die Integration läuft nicht. Stell zuerst die Verbindung wieder her."
+    }
+  },
+  "exceptions": {
+    "auth": { "message": "Melde dich erneut bei Pinnu an." },
+    "cannot_connect": { "message": "Pinnu ist nicht erreichbar." },
+    "changed": { "message": "Der Eintrag wurde anderswo geändert. Die Liste ist aktualisiert, versuch es noch einmal." },
+    "conflict": { "message": "Die Notiz wird gerade bearbeitet. Versuch es noch einmal." },
+    "empty": { "message": "Ein Eintrag braucht einen Text." },
+    "failed": { "message": "Pinnu hat die Änderung nicht angenommen." },
+    "gone": { "message": "Die Notiz ist nicht mehr verfügbar." },
+    "read_only": { "message": "Du kannst diese geteilte Notiz nur lesen." },
+    "unsafe": { "message": "Diese Änderung lässt sich von hier nicht sicher vornehmen. Mach sie in Pinnu." }
+  }
+}

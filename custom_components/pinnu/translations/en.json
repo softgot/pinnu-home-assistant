@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "lists": {
+        "title": "Which lists?",
+        "description": "Everyone who can see your Home Assistant dashboard sees these lists and can tick them off. By default Assist can see them too, including text that other people wrote. To turn that off, go to Settings → Voice assistants and stop exposing them on the Assist card.",
+        "data": {
+          "household": "Checklists on the household board (Us)",
+          "notes": "Other checklists",
+          "all_checklists": "All checklists"
+        },
+        "data_description": {
+          "household": "New checklists that are put up on the board show up by themselves.",
+          "notes": "Pick, for example, the shopping list.",
+          "all_checklists": "Also your private ones. Notes from e-mail or web pages only if you pick them above."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Pinnu again",
+        "description": "Home Assistant is no longer connected to Pinnu."
+      }
+    },
+    "abort": {
+      "already_configured": "This Pinnu account is already set up.",
+      "authorize_url_timeout": "Timed out while creating the sign-in link.",
+      "cannot_connect": "Could not read your notes from Pinnu. Try again.",
+      "cannot_register": "Pinnu did not accept the connection. Check that Home Assistant is online and that the My Home Assistant integration is enabled.",
+      "missing_configuration": "The integration is not configured.",
+      "no_url_available": "Home Assistant has no address to return to after sign-in.",
+      "oauth_error": "Pinnu sent an invalid token.",
+      "oauth_failed": "Sign-in failed.",
+      "oauth_timeout": "Sign-in took too long.",
+      "oauth_unauthorized": "Pinnu refused the sign-in.",
+      "reauth_successful": "Connected again.",
+      "user_rejected_authorize": "Pinnu was not connected: {error}",
+      "wrong_account": "That is another Pinnu account. Sign in with the same one as before."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pinnu lists",
+        "description": "By default Assist can see these lists, including text that other people wrote. To turn that off, go to Settings → Voice assistants and stop exposing them on the Assist card.",
+        "data": {
+          "household": "Checklists on the household board (Us)",
+          "notes": "Other checklists",
+          "all_checklists": "All checklists",
+          "scan_seconds": "How often to fetch"
+        },
+        "data_description": {
+          "all_checklists": "Also your private ones. Notes from e-mail or web pages only if you pick them above.",
+          "scan_seconds":"How long it takes at most until a change made on a phone shows here."
+        }
+      }
+    },
+    "abort": {
+      "cannot_connect": "Could not read your notes from Pinnu. Try again.",
+      "not_loaded": "The integration is not running. Fix the connection first."
+    }
+  },
+  "exceptions": {
+    "auth": { "message": "Sign in to Pinnu again." },
+    "cannot_connect": { "message": "Could not reach Pinnu." },
+    "changed": { "message": "The item was changed somewhere else. The list has been updated, try again." },
+    "conflict": { "message": "The note is being edited right now. Try again." },
+    "empty": { "message": "An item needs some text." },
+    "failed": { "message": "Pinnu did not accept the change." },
+    "gone": { "message": "The note is no longer available." },
+    "read_only": { "message": "You can only read this shared note." },
+    "unsafe": { "message": "This change cannot be made safely from here. Make it in Pinnu." }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "domain": "pinnu",
+  "name": "Pinnu",
+  "codeowners": ["@pointmorling"],
+  "config_flow": true,
+  "dependencies": ["auth"],
+  "documentation": "https://github.com/softgot/pinnu-home-assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/softgot/pinnu-home-assistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

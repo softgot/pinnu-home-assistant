@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "lists": {
+        "title": "Vilka listor?",
+        "description": "Alla som ser din panel i Home Assistant ser listorna och kan bocka av. Som standard kan också Assist se dem, även text som andra har skrivit. Stäng av det under Inställningar → Röstassistenter, där du slutar exponera dem på kortet för Assist.",
+        "data": {
+          "household": "Listorna på hushållets tavla Vi",
+          "notes": "Andra listor",
+          "all_checklists": "Alla listor"
+        },
+        "data_description": {
+          "household": "Nya listor som sätts upp på tavlan kommer av sig själva.",
+          "notes": "Välj till exempel inköpslistan.",
+          "all_checklists": "Även dina privata. Lappar från e-post eller webbsidor bara om du väljer dem ovan."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Logga in i Pinnu igen",
+        "description": "Home Assistant är inte längre kopplat till Pinnu."
+      }
+    },
+    "abort": {
+      "already_configured": "Det här Pinnu-kontot är redan inlagt.",
+      "authorize_url_timeout": "Det tog för lång tid att skapa länken till inloggningen.",
+      "cannot_connect": "Det gick inte att läsa dina lappar i Pinnu. Försök igen.",
+      "cannot_register": "Pinnu tog inte emot kopplingen. Kontrollera att Home Assistant har nät och att integrationen My Home Assistant är på.",
+      "missing_configuration": "Integrationen är inte inställd.",
+      "no_url_available": "Home Assistant har ingen adress att komma tillbaka till efter inloggningen.",
+      "oauth_error": "Pinnu skickade en ogiltig inloggning.",
+      "oauth_failed": "Inloggningen gick inte.",
+      "oauth_timeout": "Inloggningen tog för lång tid.",
+      "oauth_unauthorized": "Pinnu nekade inloggningen.",
+      "reauth_successful": "Kopplingen fungerar igen.",
+      "user_rejected_authorize": "Pinnu kopplades inte: {error}",
+      "wrong_account": "Det är ett annat Pinnu-konto. Logga in med samma som förut."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Listor från Pinnu",
+        "description": "Som standard kan Assist se listorna, även text som andra har skrivit. Stäng av det under Inställningar → Röstassistenter, där du slutar exponera dem på kortet för Assist.",
+        "data": {
+          "household": "Listorna på hushållets tavla Vi",
+          "notes": "Andra listor",
+          "all_checklists": "Alla listor",
+          "scan_seconds": "Hur ofta listorna hämtas"
+        },
+        "data_description": {
+          "all_checklists": "Även dina privata. Lappar från e-post eller webbsidor bara om du väljer dem ovan.",
+          "scan_seconds":"Så länge kan det högst ta innan en ändring på telefonen syns här."
+        }
+      }
+    },
+    "abort": {
+      "cannot_connect": "Det gick inte att läsa dina lappar i Pinnu. Försök igen.",
+      "not_loaded": "Integrationen är inte igång. Rätta kopplingen först."
+    }
+  },
+  "exceptions": {
+    "auth": { "message": "Logga in i Pinnu igen." },
+    "cannot_connect": { "message": "Pinnu gick inte att nå." },
+    "changed": { "message": "Raden har ändrats någon annanstans. Listan är uppdaterad, försök igen." },
+    "conflict": { "message": "Lappen ändras just nu. Försök igen." },
+    "empty": { "message": "En rad behöver en text." },
+    "failed": { "message": "Pinnu tog inte emot ändringen." },
+    "gone": { "message": "Lappen finns inte längre." },
+    "read_only": { "message": "Du kan bara läsa den här delade lappen." },
+    "unsafe": { "message": "Den här ändringen går inte att göra säkert härifrån. Gör den i Pinnu." }
+  }
+}
