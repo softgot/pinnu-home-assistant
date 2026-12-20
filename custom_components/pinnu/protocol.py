@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from typing import Any
 
 PROTOCOL_VERSION = "2026-07-28"
-CLIENT_INFO = {"name": "home-assistant-pinnu", "version": "0.1.0"}
+CLIENT_INFO = {"name": "home-assistant-pinnu", "version": "0.1.1"}
 
 
 class PinnuError(Exception):
